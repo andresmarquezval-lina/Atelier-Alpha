@@ -1,0 +1,6 @@
+{
+  "name": "Atelier FLE Belgique",
+  "description": "Supports de cours FALC, français quotidien et citoyenneté pour adultes primo-arrivants en Wallonie et à Bruxelles (Alpha, A0, A1).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
